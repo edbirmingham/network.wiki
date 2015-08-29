@@ -1,4 +1,4 @@
-In the beginning [Ed](http://edbirmingham.org) created the Raise Up Network.  And the network was without technology and inefficient.
+In the beginning [Ed](http://edbirmingham.org) created the [Raise Up Network](https://www.youtube.com/watch?v=OI0qip6XlZc).  And the network was without technology and inefficient.
 
 The Raise Up Network's goal is to match the needs of Birmingham's kids with resources available in the community.  Once matches are made, followup is required to ensure desired outcomes.  Tremendous amounts of work go into accomplishing this end.  A social networking site could help make the interactions between people in the network happen.  This is a different kind of social network.  Unlike Facebook, social would be defined as "the welfare of human beings as members of society" rather than "activities in which people spend time talking to each other or doing enjoyable things with each other" ([Webster](http://www.merriam-webster.com/dictionary/social)).  While the latter is a fine pursuit, the former is the focus of this social network.
 
