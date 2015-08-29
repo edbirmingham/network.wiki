@@ -10,4 +10,6 @@ On the day of each event, volunteers arrive at the school at 3:30pm to setup the
 
 Participants begin to arrive around 4:45pm.  The greeters meet them as they arrive and route them to the participant sign-in area where they sign-in on a tablet device ([#21](https://github.com/edbirmingham/network/issues/21)).  The people signing into the event may be there for the first time or may be a returning participant.  Ideally, returning participants would not have to fill out all the information on the sign-in form.
 
-At 5:15 the event begins with "What's New and Good".  Every person at the event has 10 seconds to tell about something new and good in their life.  This helps people make connections based on their common interests and experiences.
+From 4:45pm until 5:15pm, participants mingle, eat refreshments and get acclimated to the environment.  During this time, connectors and volunteers will engage people to register as network members ([#18](https://github.com/edbirmingham/network/issues/18)).
+
+At 5:15 the event begins with "What's New and Good".  Every person at the event has 15 seconds to say their name, where they are coming from and tell about something new and good in their life.  This helps people make connections based on their common interests and experiences.
