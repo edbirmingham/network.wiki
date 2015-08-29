@@ -9,3 +9,5 @@ Network connectors, who's job is to connect people and make sure they follow thr
 On the day of each event, volunteers arrive at the school at 3:30pm to setup the space before 4:15pm.  At 4:15pm another set of volunteers arrive and receive their assignments for the night.  Assignments are participant sign-in ([#21](https://github.com/edbirmingham/network/issues/21)), greeters/traffic control and network member registration ([#18](https://github.com/edbirmingham/network/issues/18)).
 
 Participants begin to arrive around 4:45pm.  The greeters meet them as they arrive and route them to the participant sign-in area where they sign-in on a tablet device ([#21](https://github.com/edbirmingham/network/issues/21)).  The people signing into the event may be there for the first time or may be a returning participant.  Ideally, returning participants would not have to fill out all the information on the sign-in form.
+
+At 5:15 the event begins with "What's New and Good".  Every person at the event has 10 seconds to tell about something new and good in their life.  This helps people make connections based on their common interests and experiences.
