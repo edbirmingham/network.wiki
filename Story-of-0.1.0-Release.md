@@ -20,4 +20,4 @@ At 6:00 the network transitions into the Marketplace.  Each person has 30 or 60 
 
 At 6:30 volunteers will clean up while participants mingle and follow up on offers and requests.
 
-The next day Followup with people to make sure the matches happen.  Master Network Database, members, invites (connector invited them to network night or to an action. they are responsible for encouraging them to do what they said)
+The next day, connectors follow-up with people to make sure they follow through with their commitments.
