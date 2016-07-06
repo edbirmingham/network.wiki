@@ -13,3 +13,7 @@ There will be tag categories to group the tags.  Examples of tag categories are:
 * Employer - "EAB", "Regions Bank"
 * Partner Organization - 
 * Talents - "Arts", "Math", "Technology", "Sports"
+
+Tag categories and tags need to be able to be disabled so that old taxonomies can be moved out of the way yet still be available for reporting if desired.
+
+When filtering, tags within a category will be ORed and tags between categories will be ANDed in the initial version.  Example: Talents IN ("Arts", "Sports") AND School = "G.W. Carver"
