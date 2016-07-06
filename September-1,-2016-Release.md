@@ -10,6 +10,7 @@
 * Site Contact
 * Sort list of events by date
 * Export into csv file
+* Event checkin as well as signin.  Checkin is basically attendance for people who should be at the event.
 
 ## Later
 * Search by tags and dates.
