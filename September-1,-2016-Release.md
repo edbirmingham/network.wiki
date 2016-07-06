@@ -13,7 +13,8 @@
 * Event checkin as well as signin.  Checkin is basically attendance for people who should be at the event.
 
 ## Later
-* Search by tags and dates.
+* Search by tags, dates and other attributes.
+* Metrics.
 
 # Member
 
