@@ -23,6 +23,7 @@
 * Show tags on view page
 * Search by name
 * Export into csv file
+* Ability to manually import students with appropriate tags.
 
 ## Later
 * Search functionality including tags and other attributes.
@@ -31,6 +32,7 @@
 * Sort by columns
 * Metrics on list and view pages.
 * Send emails to groups of member.
+* Ability to do an import through an upload.
 
 # Dashboards
 
