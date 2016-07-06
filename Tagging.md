@@ -1,7 +1,15 @@
 In order to deal with cohorts of students and report on network activity, a taxonomy needs to be created that will group people and events.  We are calling the taxonomy tagging.  Tags will be used in the following ways:
 
-* Search for members
-* Search for events
+* Search for members filtered by tags.
+* Search for events filtered by tags.
 * Associate events to members.  For instance, an event tagged with "Class of 2016" and "Carver High School" will be for students tagged with the same tags.  Now reporting can be done on the percentage of those students who actually participated in the event.
-* Report on event participation
-* Report on member participation
+* Report on event participation filtered by tags.
+* Report on member participation filtered by tags.
+
+There will be tag categories to group the tags.  Examples of tag categories are:
+* Graduating Class - "Class of 2016", "Class of 2017"
+* Affiliation - "Gear-Up", "Academy of Health Sciences", "Academy of Urban Educators"
+* School - "A. H. Parker", "G.W. Carver"
+* Employer - "EAB", "Regions Bank"
+* Partner Organization - 
+* Talents - "Arts", "Math", "Technology", "Sports"
