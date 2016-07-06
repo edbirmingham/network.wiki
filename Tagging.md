@@ -12,6 +12,7 @@ There will be tag categories to group the tags.  Examples of tag categories are:
 * School - "A. H. Parker", "G.W. Carver"
 * Organization - "EAB", "Regions Bank"
 * Talents - "Arts", "Math", "Technology", "Sports"
+* Neighborhood - "Smithfield", etc.
 
 Tag categories and tags need to be able to be disabled so that old taxonomies can be moved out of the way yet still be available for reporting if desired.
 
