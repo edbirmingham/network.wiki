@@ -8,16 +8,32 @@
 * Volunteers
 * School Contact
 * Site Contact
+* Sort list of events by date
+* Export into csv file
 
 ## Later
+* Search by tags and dates.
 
 # Member
 
 ## September 1st
 * Tag members
+* Show tags on view page
+* Search by name
+* Export into csv file
 
 ## Later
+* Search functionality including tags and other attributes.
 * Calculate participation hours
+* Role or title at employer/organization.
+* Sort by columns
+* Metrics on list and view pages.
+* Send emails to groups of member.
+
+# Dashboards
+
+## Later
+* Everything.
 
 # Participation
 
