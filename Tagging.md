@@ -7,7 +7,7 @@ In order to deal with cohorts of students and report on network activity, a taxo
 * Report on member participation filtered by tags.
 
 There will be tag categories to group the tags.  Examples of tag categories are:
-* Graduating Class - "Class of 2016", "Class of 2017"
+* Graduating Class - "Class of 2016", "Class of 2017" (A final decision needs to be made concerning whether to make Graduating Class a numeric attribute on the member.)
 * Affiliation - "Gear-Up", "Academy of Health Sciences", "Academy of Urban Educators"
 * School - "A. H. Parker", "G.W. Carver"
 * Employer - "EAB", "Regions Bank"
