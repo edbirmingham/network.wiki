@@ -1,0 +1,1 @@
+A way to record an interaction between [Members](Member).
