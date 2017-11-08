@@ -1,2 +1,2 @@
 - [Home](Home)
-- [Context](Context)
+- [Context and Definitions](Context)
