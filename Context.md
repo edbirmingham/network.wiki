@@ -6,7 +6,7 @@ This is a quick reference for some of the nouns and verbs within Network
 - [Action](Action)
 - [Affiliation](Affiliation)
 - [Cohort](Cohort)
-- [Common Task](Common_Task)
+- [Common Task](Common\ Task)
 - [Communication](Communication)
 - [Event](Event)
 - Extracurricular Activity
