@@ -1,3 +1,3 @@
 - [Home](Home)
 - [Context and Definitions](Context)
-- [Issue Guidelines](Issue Guidelines)
+- [Issue Guidelines](Issue-Guidelines)
