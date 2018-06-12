@@ -15,4 +15,4 @@
 
   * Select the desired permission and save the user.
 
-[[/images/user-admin-navigate.png|Assign permission and save the user.]]
+[[/images/user-admin-edit.png|Assign permission and save the user.]]
