@@ -2,3 +2,4 @@
 - [Context and Definitions](Context)
 - [Documentation](Documentation)
 - [Issue Guidelines](Issue-Guidelines)
+- [Development Process](Development-Process)
